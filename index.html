@@ -1,0 +1,27 @@
+<!DOCTYPE html> <!-- 宣告文件類型為 HTML5 -->
+<html lang="zh-Hant"> <!-- 設定網頁語言為繁體中文 -->
+  <head> <!-- 網頁標頭區塊開始 -->
+    <meta charset="utf-8" /> <!-- 設定字元編碼為 UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- 設定響應式視窗縮放 -->
+
+    <title>3D 五島集章多人互動場景</title> <!-- 設定網頁標題 -->
+
+    <link rel="stylesheet" type="text/css" href="style.css" /> <!-- 引入外部 CSS 樣式 -->
+
+    <script src="libraries/p5.min.js"></script> <!-- 引入 p5.js 主程式庫 -->
+    <script src="libraries/p5.sound.min.js"></script> <!-- 引入 p5.sound 音效函式庫 -->
+    <script src="https://cfchen58.synology.me:3443/mp.js"></script> <!-- 直接從全班共用伺服器匯入 mp.js -->
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+        }
+      }
+    </script> <!-- 設定 Three.js ES 模組來源 -->
+  </head> <!-- 網頁標頭區塊結束 -->
+
+  <body> <!-- 網頁主體區塊開始 -->
+    <script type="module" src="sketch.js"></script> <!-- 以 ES 模組方式載入 sketch.js -->
+  </body> <!-- 網頁主體區塊結束 -->
+</html> <!-- HTML 文件結束 -->
